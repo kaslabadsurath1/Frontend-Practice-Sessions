@@ -1,0 +1,28 @@
+  
+#searching-for-a-job{}
+  
+  background-image :url('https://preview.colorlib.com/theme/joblab/assets/img/gallery/help.jpg.webp');
+    background-reapet : no-repeat;
+    backgrount-size : cover;
+    border: 5px solid black;
+    background-attcahment : fixed;
+}
+
+
+#searching-for-a-job img {
+    height : 500px;
+
+}
+
+#todays-talent{
+    background-repeat : no-repeat;
+    background-size : cover;
+    background-attachment: scroll;
+    background-position : center;
+    height: 500px;
+    text-align: center;
+    color : white;
+}
+ 
+
+
